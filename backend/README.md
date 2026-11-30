@@ -46,9 +46,3 @@ Package Manager Console (default project: Hassad.Infrastructure, startup: Hassad
 - Email lookups use the unique index (`u.Email == email` instead of `ToLower()`).
 - Role and AccountStatus are enums in code (still text in the database).
 
-## Still to do (next steps)
-
-- Unit tests for the services (`Hassad.Application.Tests`) – the interfaces make this easy now.
-- Remove plain-text password support (`BCryptPasswordHasher.Verify`) once no old passwords remain.
-- Store dates in UTC everywhere (today `JoinDate`/`CreatedAt` use local time like the old data).
-- Replace the `TotalPredictions` column with a count query.
